@@ -1,0 +1,18 @@
+[project]
+name = "CrowdWisdomTradingAI"
+version = "0.1.0"
+description = "Sentiment analysis and financial ticker extraction for X creators"
+requires-python = ">=3.11"
+
+dependencies = [
+    "pydantic>=2.11.7",
+    "requests>=2.32.5",
+    "reportlab>=4.4.3",
+    # (Optional) If you later use CrewAI/LiteLLM, uncomment below:
+    # "crewai>=0.165.1",
+    # "crewai-tools>=0.62.3",
+    # "litellm>=1.74.9",
+]
+
+[tool.pip]
+# ensures pip respects pyproject
